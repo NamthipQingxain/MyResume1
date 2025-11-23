@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Executive Portfolio - Ampond Chinnaphon</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Sarabun:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --bg-dark: #0f172a;
+            --panel-bg: #1e293b;
+            --gold-accent: #d4af37; /* Champagne Gold */
+            --text-light: #f1f5f9;
+            --text-muted: #94a3b8;
+        }
+
+        body {
+            font-family: 'Sarabun', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            padding-top: 70px;
+        }
+
+        /* Executive Typography */
+        h1, h2, h3, .navbar-brand {
+            font-family: 'Cinzel', serif; /* Font for Headings */
+            letter-spacing: 1px;
+        }
+        
+        /* Navbar Styling */
+        .navbar {
+            background: rgba(15, 23, 42, 0.95);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+            backdrop-filter: blur(10px);
+        }
+        .navbar-brand {
+            color: var(--gold-accent) !important;
+            font-weight: 700;
+        }
+        .nav-link {
+            color: var(--text-muted) !important;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+        .nav-link:hover, .nav-link.active {
+            color: var(--gold-accent) !important;
+        }
+
+        /* Profile Image */
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 3px solid var(--gold-accent);
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.2);
+        }
+
+        /* Cards */
+        .exec-card {
+            background: var(--panel-bg);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 4px;
+            padding: 2rem;
+            height: 100%;
+            position: relative;
+            overflow: hidden;
+        }
+        .exec-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: var(--gold-accent);
+        }
+
+        /* Divider */
+        hr.executive-divider {
+            border: 0;
+            height: 1px;
+            background-image: linear-gradient(to right, transparent, var(--gold-accent), transparent);
+            margin: 2rem 0;
+            opacity: 1;
+        }
+
+        /* Section Header */
+        .section-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 2rem;
+            color: var(--gold-accent);
+        }
+        .section-header::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: rgba(255,255,255,0.1);
+            margin-left: 1rem;
+        }
+
+        /* Timeline */
+        .timeline-item {
+            border-left: 1px solid rgba(212, 175, 55, 0.3);
+            padding-left: 20px;
+            margin-bottom: 30px;
+            position: relative;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -5px;
+            top: 5px;
+            width: 9px;
+            height: 9px;
+            background: var(--gold-accent);
+            transform: rotate(45deg);
+        }
+
+        /* Contact List */
+        .contact-list {
+            list-style: none;
+            padding: 0;
+        }
+        .contact-list li {
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+        }
+        .contact-icon {
+            width: 30px;
+            color: var(--gold-accent);
+        }
+
+        /* Badges */
+        .project-badge {
+            background: rgba(212, 175, 55, 0.1);
+            color: var(--gold-accent);
+            border: 1px solid var(--gold-accent);
+            padding: 2px 8px;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            white-space: nowrap;
+        }
+        .hackathon-badge {
+            background: rgba(0, 242, 254, 0.1);
+            color: #00f2fe;
+            border: 1px solid #00f2fe;
+            box-shadow: 0 0 10px rgba(0, 242, 254, 0.2);
+        }
+    </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="100">
+
+    <nav id="navbar" class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">A. CHINNAPHON</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="fa-solid fa-bars text-white"></i>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#about">Executive Summary</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Track Record</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Capabilities</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        
+        <section id="about" class="mb-5">
+            <div class="row align-items-center">
+                <div class="col-lg-4 text-center">
+                    <img src="ph1.jpg" alt="Profile" class="profile-img mb-4 mb-lg-0">
+                </div>
+                <div class="col-lg-8">
+                    <h1 class="display-4 fw-bold text-white">Ampond Chinnaphon</h1>
+                    
+                    <p class="fs-5 mb-1 text-light">
+                        <em>Computer Engineering and Artificial Intelligence</em>
+                    </p>
+                    
+                    <p class="mb-1 text-light">Faculty of Engineering and Technology</p>
+                    
+                    <p>
+                        <a href="http://pim.ac.th" target="_blank" class="text-decoration-none" style="color: var(--gold-accent);">
+                            <i class="fa-solid fa-building-columns me-2"></i>Panyapiwat Institute of Management
+                        </a>
+                    </p>
+
+                    <hr class="executive-divider">
+
+                    <div class="exec-card p-4">
+                        <p class="mb-0 text-light" style="line-height: 1.8;">
+                            "นักศึกษาวิศวกรรมคอมพิวเตอร์และปัญญาประดิษฐ์ (PIM) มีจุดเด่นด้านการเรียนรู้ระบบที่ซับซ้อนได้อย่างรวดเร็ว (Fast Learner) ผสานกับทักษะการแก้ปัญหาเฉพาะหน้าและการสื่อสารจากประสบการณ์ทำงานจริง พร้อมนำทักษะด้านเทคโนโลยีและความเข้าใจผู้ใช้งาน (User Empathy) มาสร้างโซลูชันที่ตอบโจทย์ทางธุรกิจได้อย่างมีประสิทธิภาพ"
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="row g-4">
+            <div class="col-lg-8">
+                
+                <section id="experience" class="mb-5">
+                    <h2 class="section-header">Professional Track Record</h2>
+                    <div class="exec-card">
+                        
+                        <div class="timeline-item">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="fw-bold mb-0 text-white">Team Leader (Startup Track)</h5>
+                                <span class="project-badge hackathon-badge">Top 6 Finalist</span>
+                            </div>
+                            <h6 class="text-white">True CyberSafe x TrueMoney Hackathon 2025</h6>
+                            <p class="small mt-2">
+                               นำทีมผ่านการคัดเลือกเข้าสู่รอบ <strong>6 ทีมสุดท้าย (Final Round)</strong> จากผู้เข้าแข่งขันทั้งหมด 89ทีมทั่วประเทศ นำเสนอแผนธุรกิจและนวัตกรรม Startup ด้านความปลอดภัยทางการเงิน 
+                            </p>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="d-flex justify-content-between mb-1">
+                                <h5 class="fw-bold text-white">Committee Board & Planner</h5>
+                                <span class="project-badge">Leadership</span>
+                            </div>
+                            <h6 style="color: var(--gold-accent)">"Young Generation with Volunteer Spirit" Club</h6>
+                            <p class="small mt-2">
+                                <ul class="list-unstyled small text-light ps-2 border-start border-secondary">
+                                    <li class="mb-1">🔹 <strong>Strategic Planning:</strong> คิดและเขียนแผนโครงการ วางกลยุทธ์กิจกรรม (Activity Roadmap)</li>
+                                    <li class="mb-1">🔹 <strong>Budgeting:</strong> จัดทำและนำเสนอของบประมาณต่อผู้บริหาร (Executive Presentation)</li>
+                                    <li class="mb-1">🔹 <strong>Documentation:</strong> บริหารจัดการงานเอกสารและสรุปผลโครงการอย่างเป็นระบบ</li>
+                                </ul>
+                            </p>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="d-flex justify-content-between mb-1">
+                                <h5 class="fw-bold text-white">Operational Intern</h5>
+                                <small class="text-muted">Mar - May 2025</small>
+                            </div>
+                            <h6 style="color: var(--gold-accent)">CP ALL Public Company Limited (7-Eleven)</h6>
+                            <p class="small mt-2">
+                               บริหารจัดการงานหน้าร้านภายใต้สภาวะกดดัน ฝึกฝนทักษะการตัดสินใจและการแก้ปัญหาเฉพาะหน้า (Crisis Management) ได้เป็นอย่างดี 
+                            </p>
+                        </div>
+
+                        <div class="timeline-item mb-0">
+                            <div class="d-flex justify-content-between mb-1">
+                                <h5 class="fw-bold text-white">Sales Consultant</h5>
+                                <small class="text-muted">Apr - May 2024</small>
+                            </div>
+                            <h6 style="color: var(--gold-accent)">Realme (Protha Co., Ltd.)</h6>
+                            <p class="small mt-2">
+                                พัฒนาทักษะการเจรจาต่อรอง (Negotiation) และการสื่อสารข้อมูลเชิงเทคนิคให้ลูกค้าทั่วไปเข้าใจได้ง่าย เพื่อปิดการขายอย่างมีประสิทธิภาพ 
+                            </p>
+                        </div>
+
+                    </div>
+                </section>
+
+                <section id="education">
+                    <h2 class="section-header">Education Foundation</h2>
+                    <div class="exec-card">
+                        <div class="d-flex align-items-center">
+                            <div class="display-4 me-4" style="color: var(--gold-accent);"><i class="fa-solid fa-graduation-cap"></i></div>
+                            <div>
+                                <h4 class="mb-1 text-white">Panyapiwat Institute of Management</h4>
+                                <p class="mb-0 text-muted">Bachelor of Engineering (Computer Eng. & AI)</p>
+                                <p class="mb-0 text-white fw-bold">GPAX: 3.15</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+
+            <div class="col-lg-4">
+                
+                <section id="skills" class="mb-4">
+                    <h2 class="section-header">Core Capabilities</h2>
+                    <div class="exec-card">
+                        <h6 class="text-muted text-uppercase small mb-3">Technical Assets</h6>
+                        <ul class="list-unstyled">
+                            <li class="mb-2">
+                                <div class="d-flex justify-content-between small mb-1">
+                                    <span>Project Management</span>
+                                    <span class="text-warning">Advanced</span>
+                                </div>
+                                <div class="progress" style="height: 4px;">
+                                    <div class="progress-bar bg-warning" role="progressbar" style="width: 90%"></div>
+                                </div>
+                            </li>
+                            <li class="mb-2">
+                                <div class="d-flex justify-content-between small mb-1">
+                                    <span>Technical Skills</span>
+                                    <span class="text-warning">Intermediate</span>
+                                </div>
+                                <div class="progress" style="height: 4px;">
+                                    <div class="progress-bar bg-warning" role="progressbar" style="width: 75%"></div>
+                                </div>
+                            </li>
+                        </ul>
+
+                        <h6 class="text-muted text-uppercase small mb-3 mt-4">Management Skills</h6>
+                        <div class="d-flex flex-wrap gap-2">
+                            <span class="badge bg-transparent border border-secondary text-light">Agile / Scrum</span>
+                            <span class="badge bg-transparent border border-secondary text-light">Strategic Planning</span>
+                            <span class="badge bg-transparent border border-secondary text-light">Leadership</span>
+                            <span class="badge bg-transparent border border-secondary text-light">User Empathy</span>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="contact">
+                    <h2 class="section-header">Direct Contact</h2>
+                    <div class="exec-card" style="background: linear-gradient(180deg, var(--panel-bg), #16202e);">
+                        <ol class="contact-list text-small">
+                            <li>
+                                <i class="fa-solid fa-envelope contact-icon"></i>
+                                <span>6752300241<span style="color: var(--gold-accent); font-weight:bold; padding:0 3px;">@</span>stu.pim.ac.th</span>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-phone contact-icon"></i>
+                                <span>089-765-4321</span>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-map-marker-alt contact-icon"></i>
+                                <span>Chaengwattana, Nonthaburi</span>
+                            </li>
+                            <li>
+                                <i class="fa-brands fa-linkedin contact-icon"></i>
+                                <span>linkedin.com/in/ampond</span>
+                            </li>
+                        </ol>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+
+        <footer class="text-center mt-5 pt-4 border-top border-secondary text-light">
+            <small>© 2025 Ampond Chinnaphon. Executive Portfolio.</small>
+        </footer>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
